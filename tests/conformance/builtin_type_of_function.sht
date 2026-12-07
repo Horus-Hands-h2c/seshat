@@ -1,0 +1,5 @@
+fn f() { }
+print(type(f), type(print));
+
+// expect:
+// function native function

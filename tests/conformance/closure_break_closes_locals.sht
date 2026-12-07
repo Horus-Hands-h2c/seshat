@@ -1,0 +1,12 @@
+let saved = nil;
+let i = 0;
+while (i < 5) {
+  i = i + 1;
+  let inner = i * 10;
+  let grab = fn() { return inner; };
+  if (i == 2) { saved = grab; break; }
+}
+print(i, saved());
+
+// expect:
+// 2 20

@@ -1,0 +1,7 @@
+fn a(n) { return b(n) + 1; }
+fn b(n) { return c(n) + 1; }
+fn c(n) { return n; }
+print(a(1));
+
+// expect:
+// 3

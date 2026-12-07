@@ -1,0 +1,4 @@
+print(1 == 1, 1 == "1", nil == nil, nil == false, "a" == "b");
+
+// expect:
+// true false true false false

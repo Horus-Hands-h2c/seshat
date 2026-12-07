@@ -1,0 +1,4 @@
+print(type(1), type("s"), type(true), type(nil), type([]), type({}));
+
+// expect:
+// number string bool nil list map

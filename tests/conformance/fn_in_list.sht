@@ -1,0 +1,6 @@
+fn square(n) { return n * n; }
+let fns = [square];
+print(fns[0](9));
+
+// expect:
+// 81

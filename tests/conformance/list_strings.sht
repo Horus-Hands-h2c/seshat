@@ -1,0 +1,5 @@
+let names = ["Horus", "Hands"];
+print(names, names[1]);
+
+// expect:
+// ["Horus", "Hands"] Hands

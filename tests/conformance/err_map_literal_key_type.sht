@@ -1,0 +1,3 @@
+let m = {1: 2};
+
+// expect runtime error: map keys must be strings

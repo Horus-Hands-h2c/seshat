@@ -1,0 +1,5 @@
+let person = {"name": "Jana", "tags": ["h2c"]};
+print(person["name"], person["tags"][0]);
+
+// expect:
+// Jana h2c

@@ -1,0 +1,4 @@
+let items = [1];
+print(items[3]);
+
+// expect runtime error: out of range

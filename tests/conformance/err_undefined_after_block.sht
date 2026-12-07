@@ -1,0 +1,6 @@
+{
+  let hidden = 1;
+}
+print(hidden);
+
+// expect runtime error: undefined variable 'hidden'

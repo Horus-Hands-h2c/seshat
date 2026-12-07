@@ -1,0 +1,9 @@
+fn outer(a) {
+  return fn(b) {
+    return fn(c) { return a + b + c; };
+  };
+}
+print(outer(1)(2)(3));
+
+// expect:
+// 6

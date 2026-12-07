@@ -1,0 +1,8 @@
+fn make_multiplier(factor) {
+  return fn(value) { return value * factor; };
+}
+let triple = make_multiplier(3);
+print(triple(7));
+
+// expect:
+// 21

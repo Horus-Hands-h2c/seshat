@@ -1,0 +1,3 @@
+print(sort([1, "a"]));
+
+// expect runtime error: only numbers or only strings

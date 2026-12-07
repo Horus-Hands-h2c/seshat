@@ -1,0 +1,15 @@
+fn is_prime(n) {
+  if (n < 2) { return false; }
+  for (let i = 2; i * i <= n; i = i + 1) {
+    if (n % i == 0) { return false; }
+  }
+  return true;
+}
+let found = [];
+for (let n = 2; n < 20; n = n + 1) {
+  if (is_prime(n)) { push(found, n); }
+}
+print(found);
+
+// expect:
+// [2, 3, 5, 7, 11, 13, 17, 19]

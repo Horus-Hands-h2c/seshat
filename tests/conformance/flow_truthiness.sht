@@ -1,0 +1,8 @@
+if (0) { print("zero is true"); }
+if ("") { print("empty string is true"); }
+if (nil) { print("nil is true"); } else { print("nil is false"); }
+
+// expect:
+// zero is true
+// empty string is true
+// nil is false

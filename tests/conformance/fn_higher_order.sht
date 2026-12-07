@@ -1,0 +1,6 @@
+fn twice(f, x) { return f(f(x)); }
+fn inc(n) { return n + 1; }
+print(twice(inc, 5));
+
+// expect:
+// 7

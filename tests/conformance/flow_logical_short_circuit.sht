@@ -1,0 +1,4 @@
+print(nil or "fallback", "a" and "b", false and "never");
+
+// expect:
+// fallback b false

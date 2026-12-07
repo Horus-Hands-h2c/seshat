@@ -1,0 +1,8 @@
+let bar = "";
+for (let i = 0; i < 5; i = i + 1) {
+  bar = bar + "#";
+}
+print(bar, len(bar));
+
+// expect:
+// ##### 5

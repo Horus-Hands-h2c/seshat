@@ -1,0 +1,5 @@
+let double = fn(x) { return x * 2; };
+print(double(21));
+
+// expect:
+// 42

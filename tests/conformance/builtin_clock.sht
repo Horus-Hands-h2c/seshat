@@ -1,0 +1,4 @@
+print(type(clock()));
+
+// expect:
+// number

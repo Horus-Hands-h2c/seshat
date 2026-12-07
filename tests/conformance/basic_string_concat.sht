@@ -1,0 +1,4 @@
+print("a" + "b" + "c", "Horus" + " " + "Hands");
+
+// expect:
+// abc Horus Hands

@@ -1,0 +1,4 @@
+if (2 < 1) { print("no"); } else { print("yes"); }
+
+// expect:
+// yes

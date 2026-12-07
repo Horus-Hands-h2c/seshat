@@ -1,0 +1,13 @@
+fn pair() {
+  let n = 0;
+  let inc = fn() { n = n + 1; return n; };
+  let get = fn() { return n; };
+  return [inc, get];
+}
+let fns = pair();
+fns[0]();
+fns[0]();
+print(fns[1]());
+
+// expect:
+// 2

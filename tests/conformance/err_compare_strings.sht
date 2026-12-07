@@ -1,0 +1,3 @@
+print("a" < "b");
+
+// expect runtime error: cannot compare string and string

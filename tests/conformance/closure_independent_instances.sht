@@ -1,0 +1,11 @@
+fn counter() {
+  let n = 0;
+  return fn() { n = n + 1; return n; };
+}
+let a = counter();
+let b = counter();
+a(); a();
+print(a(), b());
+
+// expect:
+// 3 1

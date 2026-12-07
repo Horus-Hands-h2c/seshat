@@ -1,0 +1,14 @@
+let items = [5, 2, 9, 1];
+for (let i = 0; i < len(items); i = i + 1) {
+  for (let j = 0; j < len(items) - i - 1; j = j + 1) {
+    if (items[j] > items[j + 1]) {
+      let tmp = items[j];
+      items[j] = items[j + 1];
+      items[j + 1] = tmp;
+    }
+  }
+}
+print(items);
+
+// expect:
+// [1, 2, 5, 9]

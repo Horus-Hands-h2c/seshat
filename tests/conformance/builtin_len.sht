@@ -1,0 +1,4 @@
+print(len("abc"), len([1, 2]), len({"a": 1}));
+
+// expect:
+// 3 2 1

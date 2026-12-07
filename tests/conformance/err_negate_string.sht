@@ -1,0 +1,3 @@
+print(-"a");
+
+// expect runtime error: cannot negate string

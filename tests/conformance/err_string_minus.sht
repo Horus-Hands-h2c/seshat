@@ -1,0 +1,3 @@
+print("a" - 1);
+
+// expect runtime error: cannot apply '-' to string and number

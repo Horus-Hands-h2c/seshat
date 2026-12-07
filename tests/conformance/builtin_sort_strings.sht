@@ -1,0 +1,4 @@
+print(sort(["b", "c", "a"]));
+
+// expect:
+// ["a", "b", "c"]

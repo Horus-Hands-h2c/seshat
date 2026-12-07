@@ -1,0 +1,3 @@
+print(num("abc"));
+
+// expect runtime error: cannot read

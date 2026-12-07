@@ -1,0 +1,6 @@
+// a line comment
+let a = 1; /* block
+comment */ print(a);
+
+// expect:
+// 1

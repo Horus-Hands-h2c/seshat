@@ -1,0 +1,4 @@
+let m = {};
+print(m[1]);
+
+// expect runtime error: map keys must be strings

@@ -1,0 +1,10 @@
+fn first_odd(limit) {
+  for (let i = 0; i < limit; i = i + 1) {
+    if (i % 2 == 1) { return i; }
+  }
+  return -1;
+}
+print(first_odd(10));
+
+// expect:
+// 1

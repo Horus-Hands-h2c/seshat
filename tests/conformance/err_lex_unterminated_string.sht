@@ -1,0 +1,3 @@
+let a = "open;
+
+// expect compile error: unterminated string

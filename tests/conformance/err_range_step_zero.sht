@@ -1,0 +1,3 @@
+print(range(0, 5, 0));
+
+// expect runtime error: step cannot be zero

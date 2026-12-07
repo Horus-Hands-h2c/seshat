@@ -1,0 +1,11 @@
+let text = ["a", "b", "a", "c", "a"];
+let counts = {};
+for (let i = 0; i < len(text); i = i + 1) {
+  let word = text[i];
+  if (counts[word] == nil) { counts[word] = 0; }
+  counts[word] = counts[word] + 1;
+}
+print(counts["a"], counts["b"], counts["c"]);
+
+// expect:
+// 3 1 1

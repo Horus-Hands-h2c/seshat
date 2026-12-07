@@ -1,0 +1,4 @@
+print(str(12), str(true), num("2.5"), num("7"));
+
+// expect:
+// 12 true 2.5 7

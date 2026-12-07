@@ -1,0 +1,6 @@
+let items = [1, 2, 3];
+items[1] = 99;
+print(items);
+
+// expect:
+// [1, 99, 3]

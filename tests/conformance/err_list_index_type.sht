@@ -1,0 +1,4 @@
+let items = [1];
+print(items["0"]);
+
+// expect runtime error: list index must be a number

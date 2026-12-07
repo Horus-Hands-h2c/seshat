@@ -1,0 +1,4 @@
+print("she said \"hi\"");
+
+// expect:
+// she said "hi"

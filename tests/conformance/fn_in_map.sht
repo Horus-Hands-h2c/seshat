@@ -1,0 +1,6 @@
+fn shout(text) { return text + "!"; }
+let ops = {"shout": shout};
+print(ops["shout"]("hey"));
+
+// expect:
+// hey!

@@ -1,0 +1,6 @@
+let greeting = "hi";
+fn show() { print(greeting); }
+show();
+
+// expect:
+// hi

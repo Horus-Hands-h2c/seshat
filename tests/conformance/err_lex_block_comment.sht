@@ -1,0 +1,3 @@
+/* never closed
+
+// expect compile error: unterminated block comment

@@ -1,0 +1,11 @@
+let words = ["a", "b", "a"];
+let counts = {};
+for (let i = 0; i < len(words); i = i + 1) {
+  let w = words[i];
+  if (counts[w] == nil) { counts[w] = 0; }
+  counts[w] = counts[w] + 1;
+}
+print(counts["a"], counts["b"]);
+
+// expect:
+// 2 1

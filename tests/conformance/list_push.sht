@@ -1,0 +1,7 @@
+let items = [];
+push(items, 1);
+push(items, 2);
+print(items, len(items));
+
+// expect:
+// [1, 2] 2

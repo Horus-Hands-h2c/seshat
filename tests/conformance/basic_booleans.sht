@@ -1,0 +1,4 @@
+print(true, false, !true, !false);
+
+// expect:
+// true false false true

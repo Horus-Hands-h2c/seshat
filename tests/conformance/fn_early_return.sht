@@ -1,0 +1,8 @@
+fn sign(n) {
+  if (n < 0) { return "negative"; }
+  return "other";
+}
+print(sign(-1), sign(1));
+
+// expect:
+// negative other

@@ -1,0 +1,77 @@
+// Seshat tour: a short program that touches most of the language.
+// Run it with:  seshat run examples/tour.sht
+
+// 1. Values, arithmetic and printing.
+let width = 12;
+print("width:", width, "half:", width / 2);
+
+// 2. Functions, recursion and closures.
+fn fib(n) {
+  if (n < 2) { return n; }
+  return fib(n - 1) + fib(n - 2);
+}
+
+fn make_counter(start) {
+  let count = start;
+  return fn() {
+    count = count + 1;
+    return count;
+  };
+}
+
+print("fib(10) =", fib(10));
+
+let next = make_counter(100);
+next();
+print("counter:", next());
+
+// 3. Lists and loops.
+let primes = [];
+for (let n = 2; n < 30; n = n + 1) {
+  let prime = true;
+  for (let d = 2; d * d <= n; d = d + 1) {
+    if (n % d == 0) { prime = false; break; }
+  }
+  if (prime) { push(primes, n); }
+}
+print("primes below 30:", primes);
+
+// 4. Maps as records, and a loop that builds one.
+let records = {};
+let words = ["seshat", "writes", "seshat", "counts"];
+for (let i = 0; i < len(words); i = i + 1) {
+  let word = words[i];
+  if (records[word] == nil) { records[word] = 0; }
+  records[word] = records[word] + 1;
+}
+print("word counts:", records);
+print("keys:", keys(records));
+
+// 5. Higher-order functions and a small pipeline.
+fn map(items, f) {
+  let out = [];
+  for (let i = 0; i < len(items); i = i + 1) { push(out, f(items[i])); }
+  return out;
+}
+
+fn filter(items, keep) {
+  let out = [];
+  for (let i = 0; i < len(items); i = i + 1) {
+    if (keep(items[i])) { push(out, items[i]); }
+  }
+  return out;
+}
+
+let numbers = range(1, 11);
+let squares = map(numbers, fn(n) { return n * n; });
+let even = filter(squares, fn(n) { return n % 2 == 0; });
+print("squares:", squares);
+print("even squares:", even);
+print("sorted:", sort([9, 4, 7, 1]));
+
+// 6. A guarded computation, so a bad value fails loudly.
+fn safe_divide(a, b) {
+  assert(b != 0, "cannot divide by zero");
+  return a / b;
+}
+print("100 / 8 =", safe_divide(100, 8));

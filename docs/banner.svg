@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="150" viewBox="0 0 880 150" role="img" aria-label="Seshat, a small language from Horus Hands">
+  <rect width="880" height="150" rx="10" fill="#0F2A1D"/>
+  <rect x="1" y="1" width="878" height="148" rx="9" fill="none" stroke="#C9A227" stroke-opacity="0.55"/>
+  <text x="44" y="72" font-family="Georgia, 'Times New Roman', serif" font-size="52" letter-spacing="10" fill="#C9A227">SESHAT</text>
+  <text x="46" y="104" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#E8D9A8">lexer &#8594; parser &#8594; AST &#8594; bytecode &#8594; stack VM</text>
+  <text x="836" y="72" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" letter-spacing="2" fill="#8FB79A">HORUS HANDS</text>
+  <text x="836" y="94" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" letter-spacing="1" fill="#6E9A7B">.sht</text>
+</svg>

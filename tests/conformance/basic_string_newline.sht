@@ -1,0 +1,5 @@
+print("one\ntwo");
+
+// expect:
+// one
+// two

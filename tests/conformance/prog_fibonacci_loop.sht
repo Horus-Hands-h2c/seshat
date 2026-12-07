@@ -1,0 +1,11 @@
+let a = 0;
+let b = 1;
+for (let i = 0; i < 10; i = i + 1) {
+  let next = a + b;
+  a = b;
+  b = next;
+}
+print(a);
+
+// expect:
+// 55

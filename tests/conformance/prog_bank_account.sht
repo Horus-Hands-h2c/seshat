@@ -1,0 +1,13 @@
+fn account(balance) {
+  let deposit = fn(amount) {
+    balance = balance + amount;
+    return balance;
+  };
+  return deposit;
+}
+let acc = account(100);
+acc(50);
+print(acc(25));
+
+// expect:
+// 175

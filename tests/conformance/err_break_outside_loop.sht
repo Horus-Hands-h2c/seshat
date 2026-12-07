@@ -1,0 +1,3 @@
+break;
+
+// expect compile error: outside of a loop

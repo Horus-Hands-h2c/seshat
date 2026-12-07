@@ -1,0 +1,5 @@
+let items = [10, 20, 30];
+print(items[0], items[2]);
+
+// expect:
+// 10 30

@@ -1,0 +1,4 @@
+const limit = 1;
+limit = 2;
+
+// expect compile error: cannot assign to const 'limit'

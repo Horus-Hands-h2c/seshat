@@ -1,0 +1,9 @@
+let total = 0;
+for (let i = 0; i < 10; i = i + 1) {
+  if (i % 2 == 0) { continue; }
+  total = total + i;
+}
+print(total);
+
+// expect:
+// 25

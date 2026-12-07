@@ -1,0 +1,4 @@
+print(-(-5), !nil, !0);
+
+// expect:
+// 5 true false
